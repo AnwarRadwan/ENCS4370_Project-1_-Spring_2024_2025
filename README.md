@@ -4,7 +4,7 @@ A comprehensive implementation of the **Bin Packing Problem** heuristics using M
 
 ## 👥 Authors
 * **Anwar Atawna** (1222275)
-* **Qusai Abo sondes**
+* **Qusai Abo sondes** (1221082)
 
 ## 📝 Project Overview
 This project simulates the Bin Packing problem where items of various sizes (floats between 0.0 and 1.0) must be packed into a finite number of bins, each with a fixed capacity of **1.0**. The goal is to minimize the number of bins used.
