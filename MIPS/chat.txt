@@ -1,0 +1,11 @@
+
+--- Bin Packing ResultNumber of bins use4
+Bin 0: 0.0 0.0 0.0 
+
+Bin 1: 0.0 0.0 
+
+Bin 2: 0.0 0.0 
+
+Bin 3: 0.0 
+
+Bin 4: 
